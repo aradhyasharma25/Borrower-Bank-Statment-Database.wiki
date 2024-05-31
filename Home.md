@@ -1,9 +1,9 @@
-**# # Welcome to the Borrower-Bank-Statement-Database wiki!**
+**Welcome to the Borrower-Bank-Statement-Database wiki!**
 
-**## Problem Statement**
+**Problem Statement**
 Managing customer information, particularly their demographic details and history of bank statements, was becoming increasingly challenging due to the reliance on individual Excel files for each customer. Each Excel file contained multiple worksheets to store different types of information for the same customer. This fragmented approach made it difficult to consolidate, update, and manage the data efficiently. To streamline this process and ensure that all customer data could be easily saved and updated, we decided to transition to a database system, with MySQL chosen as the preferred platform due to its robustness and scalability.
 
-**## Approach**
+**Approach**
 To address this problem, the following approach was taken:
 
 1. Data Import and Structuring:
